@@ -25,7 +25,7 @@ def save_itinerary_to_db(state: TravelState):
         # Ensure table exists (redundancy check)
         cursor.execute("""
             CREATE TABLE IF NOT EXISTS itineraries (
-                id INTEGER PRIMARY KEY AUTO_INCREMENT,
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
                 username TEXT,
                 destination TEXT,
                 source_location TEXT,
